@@ -1,3 +1,5 @@
+The following are examples of what each screen setting can do.
+
 # timedate
 ![](https://www.soupbowl.io/wp-content/uploads/2021/05/Screenshot_20210520_205713.png)
 
