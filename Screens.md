@@ -1,4 +1,6 @@
-The following are examples of what each screen setting can do.
+Screens are dynamically loaded from the **[segments directory](https://github.com/soup-bowl/deskdash/tree/main/segments)** local to the application. The structure for detection must be a unique directory name with no symbols or spaces, and a HTML and JS file each with the folder name. The JavaScript function called each second is `update_{directoryname}`.
+
+The following are examples of what each default screen setting can do.
 
 # timedate
 ![](https://www.soupbowl.io/wp-content/uploads/2021/05/Screenshot_20210520_205713.png)
