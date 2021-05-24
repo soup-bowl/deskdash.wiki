@@ -23,3 +23,5 @@ Shows network scan information made available by the [Communicator API][api].
 Shows defined crypto graphs from [CoinGecko](https://www.coingecko.com/en).
 
 [api]: https://github.com/soup-bowl/deskdash-communicator
+
+_Screenshots taken on KDE running Reactionary theme (Windows 9x application style & Windows Classic colour scheme)._
